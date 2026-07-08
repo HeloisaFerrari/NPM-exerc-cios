@@ -1,0 +1,13 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e segredos
+.env
+
+# Logs de execução
+*.log
+npm-debug.log*
+
+# Pastas de build ou testes
+dist/
+coverage/
